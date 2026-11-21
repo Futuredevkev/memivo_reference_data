@@ -25,6 +25,14 @@ export const RESOURCE_UPLOAD_LIMITS: Readonly<Record<ResourceType, PublicResourc
   [ResourceType.CHAT_GROUP_AVATAR]: { maxFileSize: 5 * MB, formats: ALLOWED_IMAGE_FORMATS },
   [ResourceType.ALBUM_COVER]: { maxFileSize: 5 * MB, formats: ALLOWED_IMAGE_FORMATS },
   [ResourceType.PROFESSIONAL_PHOTO]: { maxFileSize: 15 * MB, formats: ALLOWED_IMAGE_FORMATS },
+  // Cloudinary Free admite subidas de 100 MB, pero genera el póster y la
+  // versión de reproducción bajo demanda sólo hasta 40 MB. La pieza debe
+  // poder reproducirse en cuanto aparece en su carpeta.
+  [ResourceType.PROFESSIONAL_VIDEO]: {
+    maxFileSize: 40 * MB,
+    maxDurationSeconds: 600,
+    formats: ALLOWED_VIDEO_FORMATS,
+  },
   [ResourceType.GUEST_PHOTO]: { maxFileSize: 10 * MB, formats: ALLOWED_IMAGE_FORMATS },
   [ResourceType.GUEST_VIDEO]: {
     maxFileSize: 100 * MB,

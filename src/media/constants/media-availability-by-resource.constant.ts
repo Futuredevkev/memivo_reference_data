@@ -44,6 +44,7 @@ export const MEDIA_AVAILABILITY_BY_RESOURCE: Readonly<
   [ResourceType.ALBUM_COVER]: false,
   [ResourceType.PROFILE_REPORT_SCREENSHOT]: false,
   [ResourceType.PROFESSIONAL_PHOTO]: true,
+  [ResourceType.PROFESSIONAL_VIDEO]: true,
   [ResourceType.GUEST_PHOTO]: true,
   [ResourceType.GUEST_VIDEO]: true,
   [ResourceType.CHAT_IMAGE]: true,

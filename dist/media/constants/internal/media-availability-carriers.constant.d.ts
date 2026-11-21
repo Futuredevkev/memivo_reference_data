@@ -47,7 +47,7 @@ export declare const MEDIA_AVAILABILITY_CARRIERS: {
     /** El archivo que se revela al abrir una pieza de una sola vez: imagen o video. */
     readonly OpenViewOnceResponseFile: readonly [ResourceType.CHAT_IMAGE, ResourceType.CHAT_VIDEO];
     /** El archivo de una foto del álbum, sea de invitado o profesional. */
-    readonly PhotoFile: readonly [ResourceType.GUEST_PHOTO, ResourceType.GUEST_VIDEO, ResourceType.PROFESSIONAL_PHOTO];
+    readonly PhotoFile: readonly [ResourceType.GUEST_PHOTO, ResourceType.GUEST_VIDEO, ResourceType.PROFESSIONAL_PHOTO, ResourceType.PROFESSIONAL_VIDEO];
     /** El archivo de una historia. */
     readonly StoryFileInfo: readonly [ResourceType.IMAGE_STORY, ResourceType.VIDEO_STORY];
 };

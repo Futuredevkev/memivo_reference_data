@@ -7,6 +7,8 @@ var ResourceType;
     ResourceType["CHAT_GROUP_AVATAR"] = "chat_group_avatar";
     ResourceType["ALBUM_COVER"] = "album_cover";
     ResourceType["PROFESSIONAL_PHOTO"] = "professional_photo";
+    /** Comparte carpeta y permisos con la foto profesional, pero usa el pipeline de video. */
+    ResourceType["PROFESSIONAL_VIDEO"] = "professional_video";
     ResourceType["GUEST_PHOTO"] = "guest_photo";
     ResourceType["GUEST_VIDEO"] = "guest_video";
     ResourceType["CHAT_IMAGE"] = "chat_image";

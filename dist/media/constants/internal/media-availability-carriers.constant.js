@@ -59,6 +59,7 @@ exports.MEDIA_AVAILABILITY_CARRIERS = {
         resource_type_enum_1.ResourceType.GUEST_PHOTO,
         resource_type_enum_1.ResourceType.GUEST_VIDEO,
         resource_type_enum_1.ResourceType.PROFESSIONAL_PHOTO,
+        resource_type_enum_1.ResourceType.PROFESSIONAL_VIDEO,
     ],
     /** El archivo de una historia. */
     StoryFileInfo: [resource_type_enum_1.ResourceType.IMAGE_STORY, resource_type_enum_1.ResourceType.VIDEO_STORY],

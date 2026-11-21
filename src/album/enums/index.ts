@@ -12,6 +12,7 @@ export * from './album-sort-field.type';
 export * from './album-sort-fields.constant';
 export * from './album-write-surface.enum';
 export * from './folder-deletion-job-status.enum';
+export * from './folder-piece-kind.enum';
 export * from './folder-sort-field.type';
 export * from './folder-sort-fields.constant';
 export * from './moderated-content-type.enum';

@@ -3,6 +3,8 @@ export declare enum ResourceType {
     CHAT_GROUP_AVATAR = "chat_group_avatar",
     ALBUM_COVER = "album_cover",
     PROFESSIONAL_PHOTO = "professional_photo",
+    /** Comparte carpeta y permisos con la foto profesional, pero usa el pipeline de video. */
+    PROFESSIONAL_VIDEO = "professional_video",
     GUEST_PHOTO = "guest_photo",
     GUEST_VIDEO = "guest_video",
     CHAT_IMAGE = "chat_image",

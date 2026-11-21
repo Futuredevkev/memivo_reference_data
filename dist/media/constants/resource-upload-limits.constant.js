@@ -26,6 +26,14 @@ exports.RESOURCE_UPLOAD_LIMITS = {
     [enums_1.ResourceType.CHAT_GROUP_AVATAR]: { maxFileSize: 5 * mb_constant_1.MB, formats: allowed_image_formats_constant_1.ALLOWED_IMAGE_FORMATS },
     [enums_1.ResourceType.ALBUM_COVER]: { maxFileSize: 5 * mb_constant_1.MB, formats: allowed_image_formats_constant_1.ALLOWED_IMAGE_FORMATS },
     [enums_1.ResourceType.PROFESSIONAL_PHOTO]: { maxFileSize: 15 * mb_constant_1.MB, formats: allowed_image_formats_constant_1.ALLOWED_IMAGE_FORMATS },
+    // Cloudinary Free admite subidas de 100 MB, pero genera el póster y la
+    // versión de reproducción bajo demanda sólo hasta 40 MB. La pieza debe
+    // poder reproducirse en cuanto aparece en su carpeta.
+    [enums_1.ResourceType.PROFESSIONAL_VIDEO]: {
+        maxFileSize: 40 * mb_constant_1.MB,
+        maxDurationSeconds: 600,
+        formats: allowed_video_formats_constant_1.ALLOWED_VIDEO_FORMATS,
+    },
     [enums_1.ResourceType.GUEST_PHOTO]: { maxFileSize: 10 * mb_constant_1.MB, formats: allowed_image_formats_constant_1.ALLOWED_IMAGE_FORMATS },
     [enums_1.ResourceType.GUEST_VIDEO]: {
         maxFileSize: 100 * mb_constant_1.MB,

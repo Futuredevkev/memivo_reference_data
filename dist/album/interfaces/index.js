@@ -52,6 +52,7 @@ __exportStar(require("./create-folder-request.interface"), exports);
 __exportStar(require("./delete-folders-request.interface"), exports);
 __exportStar(require("./delete-folders-response.interface"), exports);
 __exportStar(require("./folder-list-item-response.interface"), exports);
+__exportStar(require("./folder-photos-query-request.interface"), exports);
 __exportStar(require("./get-albums-query-request.interface"), exports);
 __exportStar(require("./get-folders-query-request.interface"), exports);
 __exportStar(require("./get-organizer-albums-query-request.interface"), exports);

@@ -44,6 +44,7 @@ exports.MEDIA_AVAILABILITY_BY_RESOURCE = {
     [resource_type_enum_1.ResourceType.ALBUM_COVER]: false,
     [resource_type_enum_1.ResourceType.PROFILE_REPORT_SCREENSHOT]: false,
     [resource_type_enum_1.ResourceType.PROFESSIONAL_PHOTO]: true,
+    [resource_type_enum_1.ResourceType.PROFESSIONAL_VIDEO]: true,
     [resource_type_enum_1.ResourceType.GUEST_PHOTO]: true,
     [resource_type_enum_1.ResourceType.GUEST_VIDEO]: true,
     [resource_type_enum_1.ResourceType.CHAT_IMAGE]: true,

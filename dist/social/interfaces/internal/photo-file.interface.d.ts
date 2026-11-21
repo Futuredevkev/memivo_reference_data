@@ -6,4 +6,6 @@ export interface PhotoFile extends MediaAvailability {
     format: string;
     width: number | null;
     height: number | null;
+    /** Duración del video cuando se conoce. Puede faltar en datos de versiones anteriores. */
+    durationSeconds?: number | null;
 }

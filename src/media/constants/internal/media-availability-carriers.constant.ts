@@ -57,6 +57,7 @@ export const MEDIA_AVAILABILITY_CARRIERS = {
     ResourceType.GUEST_PHOTO,
     ResourceType.GUEST_VIDEO,
     ResourceType.PROFESSIONAL_PHOTO,
+    ResourceType.PROFESSIONAL_VIDEO,
   ],
   /** El archivo de una historia. */
   StoryFileInfo: [ResourceType.IMAGE_STORY, ResourceType.VIDEO_STORY],

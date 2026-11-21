@@ -14,6 +14,7 @@ var PhotoErrorCode;
      * habla de BORRAR fotos: el único caller es el PATCH de edición. */
     PhotoErrorCode["GUEST_POST_EDIT_FORBIDDEN"] = "GUEST_POST_EDIT_FORBIDDEN";
     PhotoErrorCode["GUEST_VIDEO_TOO_LONG"] = "GUEST_VIDEO_TOO_LONG";
+    PhotoErrorCode["PROFESSIONAL_VIDEO_TOO_LONG"] = "PROFESSIONAL_VIDEO_TOO_LONG";
     // Photo Tags
     PhotoErrorCode["PHOTO_TAG_ALREADY_EXISTS"] = "PHOTO_TAG_ALREADY_EXISTS";
     PhotoErrorCode["PHOTO_TAG_FORBIDDEN"] = "PHOTO_TAG_FORBIDDEN";

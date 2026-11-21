@@ -36,6 +36,7 @@ export * from './create-folder-request.interface';
 export * from './delete-folders-request.interface';
 export * from './delete-folders-response.interface';
 export * from './folder-list-item-response.interface';
+export * from './folder-photos-query-request.interface';
 export * from './get-albums-query-request.interface';
 export * from './get-folders-query-request.interface';
 export * from './get-organizer-albums-query-request.interface';
