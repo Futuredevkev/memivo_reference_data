@@ -21,6 +21,8 @@ export interface GuestPostResponse<TTimestamp = string> {
    * llenarlo.
    */
   isAnnouncement: boolean;
+  /** Identifica los posts cuya emisión llegó a publicar una pista confirmada. */
+  isLivePost?: true;
   created_at: TTimestamp;
   album?: GuestPostAlbumSummary;
 }
