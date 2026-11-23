@@ -79,6 +79,8 @@ const INTENTIONAL_WITHOUT_CLIENT = {
     'hermano del anterior: mismo desvío de nginx para el preview de un post compartido.',
   'POST /auth/oauth/apple/notifications':
     'server-to-server notifications de Apple. Lo llama Apple, no la app.',
+  'POST /live-post-provider/webhook':
+    'LiveKit entrega eventos firmados de la sala al API de desarrollo.',
   'POST /moderation/users/:userId/ban':
     'superficie de OPERADOR (@Auth ADMIN): la ejerce el bot de moderación, no la app.',
   'POST /moderation/users/:userId/unban':
