@@ -39,6 +39,7 @@ __exportStar(require("./prepare-live-post-request.interface"), exports);
 __exportStar(require("./prepare-live-post-response.interface"), exports);
 __exportStar(require("./live-post-publisher-credential.interface"), exports);
 __exportStar(require("./live-post-status-response.interface"), exports);
+__exportStar(require("./live-post-viewer-admission.type"), exports);
 __exportStar(require("./create-live-post-comment-request.interface"), exports);
 __exportStar(require("./professional-photo-list-item.interface"), exports);
 __exportStar(require("./professional-photo-upload-result.interface"), exports);

@@ -23,6 +23,7 @@ export * from './prepare-live-post-request.interface';
 export * from './prepare-live-post-response.interface';
 export * from './live-post-publisher-credential.interface';
 export * from './live-post-status-response.interface';
+export * from './live-post-viewer-admission.type';
 export * from './create-live-post-comment-request.interface';
 export * from './professional-photo-list-item.interface';
 export * from './professional-photo-upload-result.interface';
