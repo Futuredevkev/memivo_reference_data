@@ -29,6 +29,7 @@ exports.ALBUM_SOCKET_EVENTS = {
         ALBUM_UPDATED_RECEIVED: 'album-updated-received',
         ALBUM_VISIBILITY_CHANGED_RECEIVED: 'album-visibility-changed-received',
         POST_DELETED: 'post-deleted',
+        LIVE_POST_COMMENTS_CHANGED: 'live-post.comments-changed',
         STORY_COMMENT_CREATED: 'story-comment.created',
         STORY_POLL_RESULTS: 'story-poll.results',
         STORY_POLL_CLOSED: 'story-poll.closed',

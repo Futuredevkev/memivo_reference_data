@@ -30,6 +30,7 @@ export * from './group-id-payload.interface';
 export * from './group-updated-payload.interface';
 export * from './hidden-ids-changed-payload.interface';
 export * from './highlights-updated-payload.interface';
+export * from './live-post-comments-changed-payload.type';
 export * from './memivo-moments-updated-payload.interface';
 export * from './message-pinned-payload.interface';
 export * from './new-message-received-payload.interface';

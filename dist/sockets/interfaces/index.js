@@ -46,6 +46,7 @@ __exportStar(require("./group-id-payload.interface"), exports);
 __exportStar(require("./group-updated-payload.interface"), exports);
 __exportStar(require("./hidden-ids-changed-payload.interface"), exports);
 __exportStar(require("./highlights-updated-payload.interface"), exports);
+__exportStar(require("./live-post-comments-changed-payload.type"), exports);
 __exportStar(require("./memivo-moments-updated-payload.interface"), exports);
 __exportStar(require("./message-pinned-payload.interface"), exports);
 __exportStar(require("./new-message-received-payload.interface"), exports);
