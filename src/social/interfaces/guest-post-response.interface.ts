@@ -21,8 +21,10 @@ export interface GuestPostResponse<TTimestamp = string> {
    * llenarlo.
    */
   isAnnouncement: boolean;
-  /** Identifica los posts cuya emisión llegó a publicar una pista confirmada. */
+  /** La emisión tiene video confirmado y sigue activa. */
   isLivePost?: true;
+  /** La publicación nació de una emisión y conserva sus reglas de acceso. */
+  isLivePostOrigin?: true;
   created_at: TTimestamp;
   album?: GuestPostAlbumSummary;
 }

@@ -26,7 +26,7 @@ export declare const ALBUM_SOCKET_EVENTS: {
         readonly ALBUM_UPDATED_RECEIVED: "album-updated-received";
         readonly ALBUM_VISIBILITY_CHANGED_RECEIVED: "album-visibility-changed-received";
         readonly POST_DELETED: "post-deleted";
-        readonly LIVE_POST_COMMENTS_CHANGED: "live-post.comments-changed";
+        readonly LIVE_POST_CONTENT_CHANGED: "live-post.content-changed";
         readonly STORY_COMMENT_CREATED: "story-comment.created";
         readonly STORY_POLL_RESULTS: "story-poll.results";
         readonly STORY_POLL_CLOSED: "story-poll.closed";

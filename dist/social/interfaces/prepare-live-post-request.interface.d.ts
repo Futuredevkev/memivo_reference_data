@@ -4,4 +4,5 @@
  */
 export interface PrepareLivePostRequest {
     operationId: string;
+    description?: string | null;
 }

@@ -6,4 +6,5 @@ export interface MemivoPostMoment<TRole extends string = AlbumMemberRole>
   extends MemivoMomentBase<TRole> {
   type: MemivoMomentType.POST;
   postId: string;
+  isLivePost?: true;
 }
