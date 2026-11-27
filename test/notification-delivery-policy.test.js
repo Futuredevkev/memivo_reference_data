@@ -171,7 +171,7 @@ test('las push-only silenciadas en foreground son exactamente las esperadas', ()
   ].sort());
 });
 
-test('los tipos que dejan fila en la campanita son 39 de 53', () => {
+test('el censo de avisos exige decidir cuáles dejan fila en la campanita', () => {
   const withBellRow = entries().filter(([, policy]) => policy.persistsBellRow);
 
   // El número de la izquierda importa más que el de la derecha: un tipo nuevo
@@ -214,8 +214,9 @@ test('los tipos que dejan fila en la campanita son 39 de 53', () => {
   // (`ALBUM_ANNOUNCEMENT`). Deja fila porque el aviso se lee completo adentro
   // de la app y la fila es la que lleva hasta él: sin ella, quien no vio la
   // push no se entera nunca.
-  assert.equal(entries().length, 53);
-  assert.equal(withBellRow.length, 39);
+  // El inicio de un directo deja una fila que abre su publicación.
+  assert.equal(entries().length, 54);
+  assert.equal(withBellRow.length, 40);
 });
 
 test('getNotificationDeliveryPolicy devuelve null ante un tipo desconocido', () => {

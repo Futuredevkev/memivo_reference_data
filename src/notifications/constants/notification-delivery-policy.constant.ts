@@ -498,6 +498,13 @@ export const NOTIFICATION_DELIVERY_POLICY: Readonly<
     replacedBy: null,
     anonymousActor: false,
   }),
+  // Abrir el álbum no garantiza que el espectador haya visto el comienzo.
+  [NotificationType.LIVE_POST_STARTED]: policy({
+    foreground: 'none',
+    bellRow: true,
+    replacedBy: null,
+    anonymousActor: false,
+  }),
   [NotificationType.CHAT_INVITATION]: policy({
     // La fila de la campanita trae sus propios botones aceptar/rechazar, pero
     // no hay ninguna superficie que la anuncie sola: sin push no te enterás.

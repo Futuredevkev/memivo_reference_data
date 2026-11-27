@@ -241,4 +241,6 @@ export enum NotificationType {
    * entera nunca.
    */
   ALBUM_ANNOUNCEMENT = 'ALBUM_ANNOUNCEMENT',
+  /** Primera publicación de video de un directo del álbum. */
+  LIVE_POST_STARTED = 'LIVE_POST_STARTED',
 }

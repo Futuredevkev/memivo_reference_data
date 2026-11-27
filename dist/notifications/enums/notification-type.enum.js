@@ -245,4 +245,6 @@ var NotificationType;
      * entera nunca.
      */
     NotificationType["ALBUM_ANNOUNCEMENT"] = "ALBUM_ANNOUNCEMENT";
+    /** Primera publicación de video de un directo del álbum. */
+    NotificationType["LIVE_POST_STARTED"] = "LIVE_POST_STARTED";
 })(NotificationType || (exports.NotificationType = NotificationType = {}));

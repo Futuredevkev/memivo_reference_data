@@ -465,6 +465,13 @@ exports.NOTIFICATION_DELIVERY_POLICY = {
         replacedBy: null,
         anonymousActor: false,
     }),
+    // Abrir el álbum no garantiza que el espectador haya visto el comienzo.
+    [enums_1.NotificationType.LIVE_POST_STARTED]: policy({
+        foreground: 'none',
+        bellRow: true,
+        replacedBy: null,
+        anonymousActor: false,
+    }),
     [enums_1.NotificationType.CHAT_INVITATION]: policy({
         // La fila de la campanita trae sus propios botones aceptar/rechazar, pero
         // no hay ninguna superficie que la anuncie sola: sin push no te enterás.

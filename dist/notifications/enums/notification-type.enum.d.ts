@@ -240,5 +240,7 @@ export declare enum NotificationType {
      * campanita es la que lleva hasta él. Sin fila, quien no vio la push no se
      * entera nunca.
      */
-    ALBUM_ANNOUNCEMENT = "ALBUM_ANNOUNCEMENT"
+    ALBUM_ANNOUNCEMENT = "ALBUM_ANNOUNCEMENT",
+    /** Primera publicación de video de un directo del álbum. */
+    LIVE_POST_STARTED = "LIVE_POST_STARTED"
 }
