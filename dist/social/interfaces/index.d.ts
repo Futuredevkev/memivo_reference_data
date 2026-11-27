@@ -40,3 +40,4 @@ export * from './toggle-reaction-response.interface';
 export * from './update-guest-post-request.interface';
 export * from './update-photo-tag-request.interface';
 export type { LivePostCoverFramesResponse } from './live-post-cover-frames-response.interface';
+export type { LivePostStatsResponse } from './live-post-stats-response.interface';
