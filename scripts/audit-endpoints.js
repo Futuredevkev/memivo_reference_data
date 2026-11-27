@@ -338,6 +338,24 @@ const endpoints = collectEndpoints();
 const client = collectClientCalls();
 const { calls: clientCalls, concatenated: clientConcatenatedPrefixes } = client;
 const documentedModeration = collectDocumentedModerationEndpoints();
+const nativeMediaConsumers = new Map([
+  ['GET /guest-posts/:postId/live/playlist.m3u8', {
+    root: 'client',
+    file: 'helpers/load-live-post-recording-source.helper.ts',
+    marker: '/live/playlist.m3u8',
+  }],
+  ['GET /guest-posts/:postId/live/segments/:roomId/:filename', {
+    root: 'api',
+    file: 'post/helpers/live-post-recording-playlist.helper.ts',
+    marker: '`segments/${roomId}/${name}`',
+  }],
+  ['GET /guest-posts/:postId/live/cover', {
+    root: 'client',
+    file: 'components/main/LivePostFeedMedia.tsx',
+    marker: 'uri: livePostMediaUrl(postId, resource)',
+  }],
+]);
+const matchedNativeMedia = [];
 
 const orphans = [];
 /**
@@ -357,6 +375,14 @@ const methodMismatches = [];
 for (const endpoint of endpoints) {
   const key = `${endpoint.method} ${endpoint.path}`;
   if (key in INTENTIONAL_WITHOUT_CLIENT) continue;
+  const nativeMedia = nativeMediaConsumers.get(key);
+  if (nativeMedia) {
+    const source = join(roots[nativeMedia.root], nativeMedia.file);
+    if (existsSync(source) && readFileSync(source, 'utf8').includes(nativeMedia.marker)) {
+      matchedNativeMedia.push(key);
+      continue;
+    }
+  }
   if (clientCallsWithMethod(client, endpoint)) continue;
   const prefix = concatenablePrefix(endpoint.path);
   if (prefix && clientConcatenatedPrefixes.has(prefix)) {
@@ -378,6 +404,9 @@ for (const endpoint of endpoints) {
 const declaredKeys = new Set(Object.keys(INTENTIONAL_WITHOUT_CLIENT));
 const liveKeys = new Set(endpoints.map((e) => `${e.method} ${e.path}`));
 const staleExcuses = [...declaredKeys].filter((key) => !liveKeys.has(key));
+for (const key of nativeMediaConsumers.keys()) {
+  if (!liveKeys.has(key)) staleExcuses.push(key);
+}
 const liveSkeletonKeys = new Set(
   endpoints.map((endpoint) => `${endpoint.method} ${endpoint.skeleton}`),
 );
@@ -395,6 +424,7 @@ const report = {
     .filter((skeletonKey) => !client.withoutMethod.has(skeletonKey))
     .length,
   matchedByConcatenation,
+  matchedNativeMedia,
   intentionalWithoutClient: declaredKeys.size,
   methodMismatches,
   orphans,
@@ -450,8 +480,9 @@ if (documentedModeration.missingReadme) {
     // veía —la del prefijo— era justo la que avalaba dos rutas ADMIN sin
     // llamador. Un número que no se puede desagregar no se puede cuestionar.
     `audit:endpoints: ${endpoints.length} endpoints, todos con consumidor ` +
-      `(${endpoints.length - declaredKeys.size - matchedByConcatenation.length} por esqueleto exacto, ` +
+      `(${endpoints.length - declaredKeys.size - matchedByConcatenation.length - matchedNativeMedia.length} por esqueleto exacto, ` +
       `${matchedByConcatenation.length} por concatenación del cliente, ` +
+      `${matchedNativeMedia.length} por reproductor o imagen nativa, ` +
       `${declaredKeys.size} huérfanos legítimos declarados); ` +
       `${documentedModeration.endpoints.length} rutas operativas de moderación verificadas.`,
   );

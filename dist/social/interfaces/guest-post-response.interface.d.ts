@@ -24,8 +24,12 @@ export interface GuestPostResponse<TTimestamp = string> {
     isAnnouncement: boolean;
     /** La emisión tiene video confirmado y sigue activa. */
     isLivePost?: true;
+    liveViewerCount?: number;
+    isLivePostReconnecting?: true;
     /** La publicación nació de una emisión y conserva sus reglas de acceso. */
     isLivePostOrigin?: true;
+    hasLivePostReplay?: true;
+    livePostCoverFrame?: number;
     created_at: TTimestamp;
     album?: GuestPostAlbumSummary;
 }

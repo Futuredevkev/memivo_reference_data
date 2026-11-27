@@ -17,6 +17,8 @@ export interface AlbumHighlights<
   mostRepliedComment: HighlightComment<TRole> | null;
   postWithMostPhotos: HighlightPost<TTimestamp, TRole> | null;
   firstPost: HighlightPost<TTimestamp, TRole> | null;
+  mostWatchedLivePost?: HighlightPost<TTimestamp, TRole> | null;
+  mostInteractiveLivePost?: HighlightPost<TTimestamp, TRole> | null;
   mostCommentedStory: HighlightStory<TTimestamp, TRole> | null;
   mostVotedStoryPoll: HighlightStoryPoll<TTimestamp, TRole> | null;
   mostInteractiveUser: HighlightUser<TRole> | null;
