@@ -339,20 +339,11 @@ const client = collectClientCalls();
 const { calls: clientCalls, concatenated: clientConcatenatedPrefixes } = client;
 const documentedModeration = collectDocumentedModerationEndpoints();
 const nativeMediaConsumers = new Map([
-  ['GET /guest-posts/:postId/live/playlist.m3u8', {
-    root: 'client',
-    file: 'helpers/load-live-post-recording-source.helper.ts',
-    marker: '/live/playlist.m3u8',
-  }],
+  // Los segmentos llegan por el manifiesto, que el API construye para el reproductor.
   ['GET /guest-posts/:postId/live/segments/:roomId/:filename', {
     root: 'api',
     file: 'post/helpers/live-post-recording-playlist.helper.ts',
     marker: '`segments/${roomId}/${name}`',
-  }],
-  ['GET /guest-posts/:postId/live/cover', {
-    root: 'client',
-    file: 'components/main/LivePostFeedMedia.tsx',
-    marker: 'uri: livePostMediaUrl(postId, resource)',
   }],
 ]);
 const matchedNativeMedia = [];
